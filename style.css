@@ -1,0 +1,143 @@
+* {
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-primaria: #8d80da;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+nav>a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero,
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.hero>img {
+    width: 50%;
+    border-radius: 8px;
+}
+
+.post {
+    max-width: 300px;
+    max-width: 100px;
+}
+
+.post>img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 50%;
+}
+
+.informacoes>a {
+    background-color: var(--cor-primaria);
+    padding: 20px;
+    border: 8px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.sobre-o-filme>h3,
+.personagens>h3,
+.curiosidades>h3,
+.onde-assistir>h3 {
+    color: var(--cor-primaria);
+}
+
+.listra-personagem {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    justify-content: center
+}
+
+.personagens>img {
+    max-width: 200px;
+    max-height: 100%;
+}
+
+.personagens {
+    border: 1px solid black;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.personagens>h4 {
+    margin: 10px, 10px;
+
+
+}
+
+.curiosidades {
+    margin-top: 40px;
+}
+
+ul {
+    margin-bottom: 20px;
+}
+
+
+ul li {
+    margin: 15px 0;
+}
+
+.onde-assistir {}
+
+.servicos-streaming {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.servico {
+    border: 2px solid #0000002c;
+    padding: 10px 30px;
+    border-radius: 8px;
+}
+
+footer{
+    background-color: var(--cor-primaria);
+    padding: 20px;text-align: center;
+    color: #fff;
+    margin-top: 50px;
+    font-size: 20px;
+}
